@@ -1,0 +1,38 @@
+.Dashboard_logo {
+
+    height: 64px;
+    border-right: 1px solid #ededed;
+    padding: 0 24px;
+
+    .Dashboard_logo_container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        gap: 16px;
+        img {
+            width: 62px;
+            object-fit: cover;
+        }
+
+        span {
+            font-size: 32px;
+            letter-spacing: 3px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        border-bottom: 1px solid #ededed;
+    }
+}
+
+.Sidebar_list {
+    padding: 15px 20px;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+
+    a:hover {
+        color: #fe6c1f;
+    }
+
+}

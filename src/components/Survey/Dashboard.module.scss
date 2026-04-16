@@ -1,0 +1,278 @@
+.Container_survey {
+    background-color: #f5f5f5;
+    height: 100vh;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 14px;
+    }
+
+    padding: 10px 16px;
+
+    .Container_survey_title {
+        color: #797979;
+        font-weight: 500;
+        margin: 10px 0;
+    }
+
+    .Container_detail_survey {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .Step_survey {
+        display: flex;
+    }
+
+    .Container_survey_step {
+        margin-bottom: 20px;
+    }
+}
+
+.Container_survey_detail {
+    border-top: 1px solid #797979;
+    padding-top: 14px;
+}
+
+.btn_submit_survey {
+    width: 100%;
+    height: 40px;
+}
+
+.btn_danger {
+    width: 100%;
+    height: 40px;
+    margin-top: 20px;
+}
+
+.Survey_note_container-step {
+    padding-left: 18px;
+}
+
+.Survey_note_container {
+    margin-top: 20px;
+    color: #1d75d3;
+
+    h3 {
+        margin-bottom: 5px;
+    }
+
+    p {
+        margin-top: 10px;
+    }
+}
+
+.Repair_detail_container {
+    margin: 10px 0px 20px 0;
+
+    .Repair_detail_sumary {
+        display: flex;
+        margin: 10px 0;
+        justify-content: space-between;
+    }
+}
+
+.Images-Repair {
+    margin-right: 10px;
+}
+
+.Scan_overlay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+
+    .Scan_container {
+        display: block;
+        position: relative;
+        width: 400px;
+        // height: 80vh;
+        padding-bottom: 10px;
+        background-color: #fff;
+        border-radius: 6px;
+    }
+
+    h1 {
+        text-align: center;
+        color: $primary-color;
+    }
+
+    h3 {
+        text-align: center;
+        color: #333;
+        font-weight: 500;
+        // margin-bottom: 10px;
+        color: $primary-color;
+    }
+
+    .Scan_container_cancel {
+    position: absolute;
+    font-size: 25px;
+    font-weight: 600;
+    color: #666;
+    right: 4%;
+    top: 0%;
+    }
+
+    p {
+        font-size: 14px;
+        color: $primary-color;
+    }
+
+    .Scan_container_note {
+        margin-left: 10px;
+        color: red;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+}
+
+.Scan_container_btn,
+.Scan_container_btn--action {
+    padding: 0 10px;
+    margin-bottom: 10px;
+}
+
+.Scan_container_btn--action {
+    display: flex;
+    justify-content: center;
+}
+
+.Scan_container_list-CntrNo {
+    display: flex;
+    width: 100%;
+    gap: 0px;
+    margin-bottom: 5px;
+    justify-content: center;
+    padding: 0 6px;
+    top: 52%;
+    flex-wrap: wrap;
+    // display: flex;
+    // position: absolute;
+    // gap: 20px;
+    // // justify-content: space-between;
+    // margin-bottom: 5px;
+    // padding: 0 6px;
+    // // margin-right: 10px;
+    // // justify-content: space-between;
+}
+
+.Scan_container_list-CntrNo--item {
+    // border: 1px solid #d1d1d1;
+    // padding: 5px 10px;
+    // border-radius: 6px;
+    // color: #616161;
+    border: 1px solid #3cff00;
+    padding: 5px 10px;
+    border-radius: 6px;
+    color: #3cff00;
+}
+
+.Scan_container_list-CntrNo--item.active {
+    background-color: #218d00;
+    color: #fff;
+}
+
+.Scan_container_btn--action-item {
+    background-color: $primary-color !important;
+}
+
+// .Ratio_content {
+//     height: 100%;
+//     display: flex;
+//     align-items: center;
+// }
+
+.camera-focus {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    top: 30%;
+    left: 33%;
+}
+
+.camera-focus span {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/* 4 góc */
+.camera-focus span::before,
+.camera-focus span::after {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 4px solid #00ffcc;
+    /* màu góc */
+}
+
+/* Góc trên trái */
+.camera-focus span::before {
+    top: 0;
+    left: 0;
+    border-right: none;
+    border-bottom: none;
+}
+
+/* Góc dưới phải */
+.camera-focus span::after {
+    bottom: 0;
+    right: 0;
+    border-left: none;
+    border-top: none;
+}
+
+/* thêm 2 góc còn lại */
+.camera-focus::before,
+.camera-focus::after {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 4px solid #00ffcc;
+}
+
+/* Góc trên phải */
+.camera-focus::before {
+    top: 0;
+    right: 0;
+    border-left: none;
+    border-bottom: none;
+}
+
+/* Góc dưới trái */
+.camera-focus::after {
+    bottom: 0;
+    left: 0;
+    border-right: none;
+    border-top: none;
+}
+.image-item {
+    position: relative;
+    display: inline-block;
+    margin: 5px;
+
+    button {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+}
+.Upload_title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}

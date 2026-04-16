@@ -1,0 +1,102 @@
+.Login_container {
+    background-image: url('/cargo-containers-on-blue-sky-background-with-ai-generated-free-photo.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+    .Modal_login {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        left: 0;
+        background-color: rgba(0, 0, 0, 0.3);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .Login_content {
+            // width: 500px;
+            // height: 300px;
+            // background-color: #fff;
+            // border-radius: 6px;
+        }
+    }
+}
+.Modal_login_container {
+    width: 370px;
+    padding: 10px 20px 20px 20px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 3px 10px 0 rgba(0, 0, 0, 0.14);
+    box-sizing: border-box;
+    overflow: hidden;
+    h1 {
+        font-size: 1.7vw;
+        font-weight: 400;
+        margin-bottom: 3vw;
+    }
+    img {
+        width: 35%;
+    }
+    .Modal_login_container--logo {
+        display: flex;
+        justify-content: center;
+    }
+    .Modal_login_container--title {
+        text-align: center;
+        h4 {
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 44px;
+            color: #0060b3;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+            font-variant: tabular-nums;
+            font-feature-settings: 'tnum';
+        }
+        h3 {
+            letter-spacing: 7px;
+            font-size: 25px;
+            margin-top: 6px;
+        }
+        margin-bottom: 30px;
+    }
+}
+.Modal_login_help {
+    width: 100%;
+    display: flex;
+    font-size: 14px;
+    color: #6f6f6f;
+    justify-content: flex-start;
+    span {
+        cursor: pointer;
+    }
+}
+
+.Modal_login_input_list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    // input {
+    //     height: 2.5vw;
+    //     padding: .5vw;
+    //     font-size: .77vw;
+    //     border: .1vw solid #dcdcdc;
+    //     margin-bottom: 1vw;
+    // }
+    button {
+        height: 36px;
+        border-radius: 4px;
+        padding: 12px;
+        font-size: 14px;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: $primary-color;
+        border: none;
+        cursor: pointer;
+    }
+}

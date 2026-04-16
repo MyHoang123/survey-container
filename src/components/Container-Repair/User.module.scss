@@ -1,0 +1,200 @@
+.Order_container {
+    background-color: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    min-height: 88.2vh;
+
+    .Order_container_header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 18px;
+    }
+
+    .Order_container_header-title {
+        font-weight: 600;
+        font-size: 16px;
+    }
+
+    .Order_container_header-filter {
+        display: flex;
+        gap: 10px;
+    }
+}
+
+.Order_container_page {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.Conatiner_item {
+    display: flex;
+    align-items: center;
+
+    img {
+        border-radius: 8px;
+        width: 36px;
+        height: 36px;
+    }
+
+    .Container_item_info {
+        margin-left: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        width: 70%;
+
+        span {
+            font-size: 13px;
+            font-weight: 700;
+            color: #e83c4a;
+            width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        p {
+            font-size: 11px;
+            font-weight: 600;
+            color: rgb(158, 158, 158);
+            width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    }
+}
+
+.Repair_detail_sumary {
+    display: flex;
+    margin: 10px 0;
+    justify-content: space-between;
+}
+
+.Content_Print--img {
+    width: 80px;
+}
+
+
+.Content_Print {
+    // min-height: 600px;
+    background-color: #fff;
+
+    // padding: 10px 20px;
+    .Content_Print_Title {
+        text-align: center;
+    }
+
+    .Content_Print_Content-Info {
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: 700;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .Content_Print_Content-Subtitle {
+        margin: 30px 0 20px 0;
+    }
+
+    /* Khung tổng */
+    .Content_Print_Content-Repair {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: "Times New Roman", Arial, sans-serif;
+        font-size: 13px;
+        margin-top: 12px;
+    }
+
+    // .Content_Print_Content-Repair--container {
+    //     // min-height: 450px;
+    //     overflow: hidden;
+    // }
+    /* Header */
+    .Content_Print_Content-Repair thead th {
+        border: 1px solid #000;
+        padding: 8px 6px;
+        text-align: center;
+        font-weight: bold;
+        background-color: #f2f2f2;
+    }
+
+    /* Body */
+    .Content_Print_Content-Repair tbody td {
+        border: 1px solid #000;
+        padding: 6px;
+        vertical-align: middle;
+    }
+
+    /* Căn chỉnh theo cột */
+    .Content_Print_Content-Repair td:nth-child(3),
+    .Content_Print_Content-Repair td:nth-child(4),
+    .Content_Print_Content-Repair td:nth-child(5) {
+        text-align: center;
+    }
+
+    .Content_Print_Content-Repair td:nth-child(6) {
+        text-align: center;
+    }
+
+    /* In đậm tiền */
+    .Content_Print_Content-Repair td:last-child {
+        font-weight: bold;
+    }
+
+    /* Dòng */
+    .Content_Print_Content-Repair tbody tr {
+        height: 32px;
+    }
+
+    .Content_Print_Content-Repair tfoot td {
+        border: 1px solid #000;
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .Content_Print_Content-Repair tfoot tr {
+        background-color: #f8f8f8;
+    }
+
+    .Content_Print_Content-Signature {
+        margin: 40px 0;
+        font-size: 18px;
+        font-weight: 700;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .Content_Print_Content-Info--Id {
+        text-align: center;
+
+        .Content_Print_Content-Signature--title {
+            margin-bottom: 60px;
+        }
+    }
+}
+
+.Content_print_QRCODE {
+    margin-top: 30px;
+    width: 500px;
+    height: 500px;
+
+    h2 {
+        text-align: left;
+    }
+
+    img {
+        width: 50%;
+        height: 50%;
+    }
+}
+
+.Images_Repair_container {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}

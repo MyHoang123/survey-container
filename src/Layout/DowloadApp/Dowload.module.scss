@@ -1,0 +1,43 @@
+.Dowload_container {
+    width: 800px;
+    height: 40px;
+    // background-color: #fff;
+    background: linear-gradient(to right, #fff, #33adf9);
+    // left: 50%;
+    // right: 50%;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.Dowload {
+    position: fixed;
+    top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.Dowload_container {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding-right: 10px;
+
+    button {
+        height: 30px;
+        border-radius: 4px;
+        padding: 12px;
+        font-size: 14px;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: $primary-color;
+        border: none;
+        cursor: pointer;
+    }
+
+    .Dowload_container-title {
+        margin-right: 4px;
+    }
+}

@@ -1,0 +1,136 @@
+.Dashboard_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        width: 30%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    span {
+        font-size: 20px;
+        letter-spacing: 3px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+}
+
+.Dashboard_navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.Navbar_Info_logo {
+    width: 50px;
+}
+
+.Navbar_Info {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    .Navbar_Info-user {
+        cursor: pointer;
+    }
+}
+
+.Notifi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    background-color: #333;
+    border-radius: 50%;
+}
+
+.Modal_logout {
+    height: 26px;
+    width: 120px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    color: #0072fe;
+    background-color: #fff;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    right: 10px;
+    bottom: -10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.Modal_logout:active {
+    background-color: #f6f6f6;
+}
+
+.Navbar_Info-user:hover .Modal_logout {
+    display: flex !important;
+}
+
+.Notify {
+    cursor: pointer;
+}
+
+@keyframes bellShake {
+    0% {
+        transform: rotate(0);
+    }
+
+    15% {
+        transform: rotate(15deg);
+    }
+
+    30% {
+        transform: rotate(-15deg);
+    }
+
+    45% {
+        transform: rotate(10deg);
+    }
+
+    60% {
+        transform: rotate(-10deg);
+    }
+
+    75% {
+        transform: rotate(5deg);
+    }
+
+    100% {
+        transform: rotate(0);
+    }
+}
+
+.Notify_container {
+    position: relative;
+    font-size: 18px;
+}
+
+.Notify_container.active {
+    animation: bellShake 0.6s ease-in-out infinite;
+}
+
+.Notify_container.active .Notify_container_amount {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Notify_container_amount {
+    position: absolute;
+    top: 14px;
+    right: -7px;
+    background-color: red;
+    display: none;
+
+    color: #fff;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    font-size: 11px;
+}
